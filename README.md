@@ -1,2 +1,3 @@
-# flex-travel-planner-xy4z
-Automated issue comment bot repository
+# Flex Travel Planner Xy4Z
+
+Automated issue comment bot repository.
